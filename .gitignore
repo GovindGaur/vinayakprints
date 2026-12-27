@@ -1,0 +1,5 @@
+node_modules/
+# full-size originals stay on your machine, only the web versions in assets/img are published
+photos/
+.DS_Store
+Thumbs.db

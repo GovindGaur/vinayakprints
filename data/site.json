@@ -1,0 +1,17 @@
+{
+  "name": "Vinayak Prints",
+  "since": "1998",
+  "url": "https://govindgaur.github.io/vinayakprints/",
+  "whatsapp": "917976375582",
+  "phoneShown": "79763 75582",
+  "instagram": "https://www.instagram.com/vina_yakprints/",
+  "address": ["139, Near Birla School", "Chopasni, Jodhpur", "Rajasthan"],
+  "map": "https://www.google.com/maps/search/?api=1&query=139%2C%20Near%20Birla%20School%2C%20Chopasni%2C%20Jodhpur%2C%20Rajasthan",
+  "categories": [
+    { "slug": "suits", "name": "Suits", "photo": "pink-orange-lehriya-suit-3", "intro": "Kurta and pant sets in printed cotton, several with a matching dupatta." },
+    { "slug": "cord-sets", "name": "Cord sets", "photo": "brown-embroidered-cord-set-8", "intro": "Matching top and pants, easy to wear from morning to evening." },
+    { "slug": "kurtis", "name": "Kurtis", "photo": "plus-kurti-2", "intro": "Printed cotton kurtis, including a full range in 3XL, 4XL and 5XL." },
+    { "slug": "mens-shirts", "name": "Men's shirts", "photo": "chevron-shirt-1", "intro": "Printed cotton shirts for men, in M to XXL." },
+    { "slug": "fabrics", "name": "Fabrics", "photo": "katha-fabric-4", "intro": "Pure cotton fabric and unstitched dress material, to be tailored your way." }
+  ]
+}
